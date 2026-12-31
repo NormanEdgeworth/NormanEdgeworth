@@ -1,16 +1,16 @@
-## Hi there 👋
+<!-- profile:generated -->
+# Hi, I'm NormanEdgeworth
 
-<!--
-**NormanEdgeworth/NormanEdgeworth** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software engineer focused on NormanEdgeworth and clean tooling.
 
-Here are some ideas to get you started:
+### Currently working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- node project
+
+<img src="https://streak-stats.demolab.com?user=NormanEdgeworth&theme=radical&hide_border=true" height="150" />
+
+<img src="https://github-readme-stats.vercel.app/api?username=NormanEdgeworth&show_icons=true&hide_title=true&theme=radical" height="150" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=NormanEdgeworth&theme=radical&hide_border=true" />
+
+![Profile views](https://komarev.com/ghpvc/?username=NormanEdgeworth&color=7F52FF)
